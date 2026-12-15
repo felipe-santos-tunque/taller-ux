@@ -2,7 +2,7 @@
  
 Formulario de inscripcion redisenado aplicando principios de UX/UI.
  
-Pagina publicada: https://github.com/felipe-santos-tunque/taller-ux.git
+Pagina publicada: https://felipe-santos-tunque.github.io/taller-ux/
  
 ## Cambios aplicados
  
